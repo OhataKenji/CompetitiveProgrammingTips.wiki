@@ -23,4 +23,4 @@
 | find | obj.index() |全部は indices = [i for i, x in enumerate(my_list) if x == "whatever"]|
 | next_permutation | なし | import itertools permutations combinations  product combinations_with_replacement  https://qiita.com/uni745e/items/9823ce5cd9c279a12d8a| 
 | __builtin_popcount | bin(42)[2:].count('1') |整数 x を二進数で表したとき、1 であるようなビットの個数を返す関数 |
-| bitset | |https://qiita.com/7shi/items/41d262ca11ea16d85abc|
+| bitset | bisect.bisect_left/right | insertはO(N) かかるhttps://qiita.com/7shi/items/41d262ca11ea16d85abc|
