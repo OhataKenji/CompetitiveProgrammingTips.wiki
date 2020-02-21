@@ -20,7 +20,7 @@
 | tuple | tuple | 標準 |
 | assert | assert | |
 | count | obj.count() | 一括でしたいときは collections.Counter で キーに要素、値に出現回数になる most_common()で出現回数順に取得 https://note.nkmk.me/python-collections-counter/|
-| find | |
+| find | obj.index() ||
 | next_permutation | |
 | __builtin_popcount | |
 | bitset | |
