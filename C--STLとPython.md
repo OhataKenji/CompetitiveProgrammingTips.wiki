@@ -22,5 +22,5 @@
 | count | obj.count() | 一括でしたいときは collections.Counter で キーに要素、値に出現回数になる most_common()で出現回数順に取得 https://note.nkmk.me/python-collections-counter/|
 | find | obj.index() |全部は indices = [i for i, x in enumerate(my_list) if x == "whatever"]|
 | next_permutation | なし | import itertools permutations combinations  product combinations_with_replacement  https://qiita.com/uni745e/items/9823ce5cd9c279a12d8a| 
-| __builtin_popcount | |整数 x を二進数で表したとき、1 であるようなビットの個数を返す関数 |
+| __builtin_popcount | bin(42)[2:].count('1') |整数 x を二進数で表したとき、1 であるようなビットの個数を返す関数 |
 | bitset | |
