@@ -18,9 +18,9 @@
 | set | set | 標準 |
 | pair | なし | tupleで可 |
 | tuple | tuple | 標準 |
-| assert | assert | |
+| assert | assert | 標準|
 | count | obj.count() | 一括でしたいときは collections.Counter で キーに要素、値に出現回数になる most_common()で出現回数順に取得 https://note.nkmk.me/python-collections-counter/|
 | find | obj.index() |全部は indices = [i for i, x in enumerate(my_list) if x == "whatever"]|
-| next_permutation | |
+| next_permutation | なし | import itertools permutations combinations  product combinations_with_replacement  https://qiita.com/uni745e/items/9823ce5cd9c279a12d8a| 
 | __builtin_popcount | |
 | bitset | |
