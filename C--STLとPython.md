@@ -7,7 +7,7 @@
 | swap | a,b = b, a| とかでもよい|
 | gcd | math.gcd(a,b) | Python3.5以前は fractions.gcd() |
 | rand | random.random() random.randrange() random.randint() |https://note.nkmk.me/python-random-randrange-randint/|
-| clock | |
+| clock | time.time |　time.timie()の差分をとる|
 | reverse | obj[::-1] reversed .reverse()|
 | sort | sorted()/ obj.sort() | .sortは破壊的なソート,sorted非破壊的なソートデフォルトで昇順, reverse=Trueで降順,key=でキー指定可 https://note.nkmk.me/python-list-sort-sorted/|
 | vector | 配列 | 標準で可変長配列 |
