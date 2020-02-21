@@ -6,7 +6,7 @@
 | min/max | max/min |標準|
 | swap | a,b = b, a| とかでもよい|
 | gcd | math.gcd(a,b) | Python3.5以前は fractions.gcd() |
-| rand | |
+| rand | random.random() random.randrange() random.randint() |https://note.nkmk.me/python-random-randrange-randint/|
 | clock | |
 | reverse | obj[::-1] reversed .reverse()|
 | sort | sorted()/ obj.sort() | .sortは破壊的なソート,sorted非破壊的なソートデフォルトで昇順, reverse=Trueで降順,key=でキー指定可 https://note.nkmk.me/python-list-sort-sorted/|
