@@ -5,7 +5,7 @@
 | string | str() |標準|
 | min/max | max/min |標準|
 | swap | a,b = b, a| とかでもよい|
-| __gcd | |
+| gcd | math.gcd(a,b) | Python3.5以前は fractions.gcd() |
 | rand | |
 | clock | |
 | reverse | |
