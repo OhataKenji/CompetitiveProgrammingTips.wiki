@@ -13,13 +13,13 @@
 | vector | 配列 | 標準で可変長配列 |
 | stack/queue | lsit/from collections import deque | 簡単なものならlistでできる.pop(),popleft(),append() キューはdequeが高速.(listはpopのたびに全体をシフトさせるのて遅い)
 | priority_queue | |
-| map | |
+| map | dict | 標準 |
 | lower_bound | |
-| set | |
-| pair | |
-| tuple | |
+| set | set | 標準 |
+| pair | なし | tupleで可 |
+| tuple | tuple | 標準 |
 | assert | |
-| count | |
+| count | obj.count() | 一括でしたいときは collections.Counter で キーに要素、値に出現回数になる most_common()で出現回数順に取得 https://note.nkmk.me/python-collections-counter/|
 | find | |
 | next_permutation | |
 | __builtin_popcount | |
